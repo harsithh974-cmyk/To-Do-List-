@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple, Transparent Pricing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="pricing-page">
+    <!-- Hero Header & Billing Toggle -->
+    <header class="pricing-header">
+      <h1 class="pricing-title">Simple, Transparent Pricing</h1>
+      <p class="pricing-subtitle">Choose the perfect plan for your needs.</p>
+
+      <!-- Interactive Billing Switch -->
+      <div class="billing-toggle" role="group" aria-label="Billing cycle">
+        <button
+          type="button"
+          class="toggle-btn is-active"
+          data-billing="monthly"
+          aria-pressed="true"
+        >
+          Monthly
+        </button>
+
+        <button
+          type="button"
+          class="toggle-btn"
+          data-billing="yearly"
+          aria-pressed="false"
+        >
+          <span>Yearly</span>
+          <span class="savings-badge">Save 20%</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Pricing Cards Grid -->
+    <section class="pricing-grid" aria-label="Subscription plans">
+      <!-- Starter Plan -->
+      <article class="pricing-card">
+        <div class="card-header">
+          <h2 class="plan-name">Starter</h2>
+          <p class="plan-description">
+            Essential tools for individuals and small personal projects.
+          </p>
+        </div>
+
+        <div class="price-block">
+          <span class="currency" aria-hidden="true">$</span>
+          <span
+            class="price-amount"
+            data-monthly="10"
+            data-yearly="96"
+          >10</span>
+          <span class="price-period">per month</span>
+        </div>
+
+        <ul class="feature-list">
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Up to 3 active projects</span>
+          </li>
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>10 GB cloud storage</span>
+          </li>
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Basic usage analytics</span>
+          </li>
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Standard email support</span>
+          </li>
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Weekly automated backups</span>
+          </li>
+        </ul>
+
+        <button type="button" class="cta-btn cta-btn--secondary" data-plan="Starter">
+          Get Started
+        </button>
+      </article>
+
+      <!-- Pro Plan (Most Popular) -->
+      <article class="pricing-card pricing-card--popular">
+        <div class="popular-badge">MOST POPULAR</div>
+
+        <div class="card-header">
+          <h2 class="plan-name">Pro</h2>
+          <p class="plan-description">
+            Everything growing creators and professionals need to scale fast.
+          </p>
+        </div>
+
+        <div class="price-block">
+          <span class="currency" aria-hidden="true">$</span>
+          <span
+            class="price-amount"
+            data-monthly="25"
+            data-yearly="240"
+          >25</span>
+          <span class="price-period">per month</span>
+        </div>
+
+        <ul class="feature-list">
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Unlimited active projects</span>
+          </li>
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>100 GB cloud storage</span>
+          </li>
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Advanced real-time reports</span>
+          </li>
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Priority 24/7 chat support</span>
+          </li>
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Custom domains &amp; API access</span>
+          </li>
+        </ul>
+
+        <button type="button" class="cta-btn cta-btn--primary" data-plan="Pro">
+          Choose Pro
+        </button>
+      </article>
+
+      <!-- Team Plan -->
+      <article class="pricing-card">
+        <div class="card-header">
+          <h2 class="plan-name">Team</h2>
+          <p class="plan-description">
+            Dedicated collaboration, security, and controls for whole teams.
+          </p>
+        </div>
+
+        <div class="price-block">
+          <span class="currency" aria-hidden="true">$</span>
+          <span
+            class="price-amount"
+            data-monthly="50"
+            data-yearly="480"
+          >50</span>
+          <span class="price-period">per month</span>
+        </div>
+
+        <ul class="feature-list">
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Up to 25 team workspaces</span>
+          </li>
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>1 TB shared team storage</span>
+          </li>
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Role-based access &amp; SSO</span>
+          </li>
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Dedicated account manager</span>
+          </li>
+          <li class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>99.9% uptime SLA guarantee</span>
+          </li>
+        </ul>
+
+        <button type="button" class="cta-btn cta-btn--secondary" data-plan="Team">
+          Contact Us
+        </button>
+      </article>
+    </section>
+
+    <!-- Accessible Feedback Banner for Plan Selection -->
+    <p class="selection-status" id="selection-status" role="status" aria-live="polite" hidden></p>
+
+    <!-- Footer -->
+    <footer class="pricing-footer">
+      <p>&copy; 2026 NovaFlow Suite. All rights reserved. Fictional plans shown for demo purposes.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
