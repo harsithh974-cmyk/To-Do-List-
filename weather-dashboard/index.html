@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeatherNow — Live Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-glow bg-glow--top" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--bottom" aria-hidden="true"></div>
+
+  <div class="app-container">
+    <!-- Header Section -->
+    <header class="site-header">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v2"></path>
+            <path d="M4.93 4.93l1.41 1.41"></path>
+            <path d="M20 12h2"></path>
+            <path d="M17.66 6.34l1.41-1.41"></path>
+            <path d="M16 12a4 4 0 0 0-7.46-2"></path>
+            <path d="M17.5 19H7a4 4 0 0 1-.4-7.98A5 5 0 0 1 16.5 12a3.5 3.5 0 0 1 1 6.99z"></path>
+          </svg>
+        </div>
+        <div>
+          <h1 class="site-title">WeatherNow</h1>
+          <p class="site-subtitle">Your weather, wherever you are.</p>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Dashboard sections">
+        <a href="#current-weather-section" class="nav-link">Current</a>
+        <a href="#forecast-section" class="nav-link">5-Day Forecast</a>
+      </nav>
+    </header>
+
+    <main class="dashboard-main">
+      <!-- City Search Section -->
+      <section class="search-section glass-card" aria-label="Search city weather">
+        <form class="search-form" id="search-form" novalidate>
+          <label for="city-input" class="sr-only">City name</label>
+          <div class="search-bar">
+            <input
+              type="text"
+              id="city-input"
+              class="search-input"
+              placeholder="Search for a city..."
+              autocomplete="off"
+              maxlength="100"
+            >
+            <button type="submit" class="search-btn" id="search-btn">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <span>Search</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Loading & Error Status Messages -->
+        <p class="status-message status-message--loading" id="loading-message" role="status" aria-live="polite" hidden>
+          Loading...
+        </p>
+        <p class="status-message status-message--error" id="error-message" role="alert" aria-live="assertive" hidden></p>
+      </section>
+
+      <!-- Empty Welcome State (Shown before first search) -->
+      <section class="empty-state glass-card" id="empty-state">
+        <div class="empty-icon" aria-hidden="true">🌍</div>
+        <h2 class="empty-title">Check Live Weather Anywhere</h2>
+        <p class="empty-text">
+          Enter any city name above to view real-time conditions and a 5-day forecast powered by Open-Meteo.
+        </p>
+      </section>
+
+      <!-- Current Weather Section -->
+      <section
+        class="current-weather glass-card"
+        id="current-weather-section"
+        aria-label="Current weather"
+        hidden
+      >
+        <div class="current-top">
+          <div class="location-block">
+            <h2 class="city-name" id="current-city"></h2>
+            <p class="country-name" id="current-country"></p>
+            <p class="local-datetime" id="current-datetime"></p>
+          </div>
+
+          <div class="current-condition-badge">
+            <span class="current-icon" id="current-icon" aria-hidden="true"></span>
+            <span class="current-condition" id="current-condition"></span>
+          </div>
+        </div>
+
+        <div class="current-bottom">
+          <div class="temperature-display">
+            <span class="temperature-value" id="current-temp"></span>
+            <span class="temperature-unit">°C</span>
+          </div>
+          <p class="current-description" id="current-description"></p>
+        </div>
+      </section>
+
+      <!-- Five-Day Forecast Section -->
+      <section
+        class="forecast-section"
+        id="forecast-section"
+        aria-label="Five-day weather forecast"
+        hidden
+      >
+        <h2 class="section-heading">5-Day Forecast</h2>
+        <div class="forecast-grid" id="forecast-grid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Powered by Open-Meteo Free Weather &amp; Geocoding API &bull; WeatherNow</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
